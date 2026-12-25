@@ -10,9 +10,9 @@ function About() {
   return (
     <div className="max-w-4xl mx-auto px-4 sm:px-6 py-12">
       <div className="bg-white rounded-2xl border border-zinc-200 shadow-sm p-8">
-        <h1 className="text-3xl font-extrabold text-zinc-900 mb-4">Tentang KaryaBit</h1>
+        <h1 className="text-3xl font-extrabold text-zinc-900 mb-4">Tentang AgrilBit</h1>
         <p className="text-zinc-600 leading-relaxed mb-4">
-          <strong>KaryaBit</strong> adalah platform katalog produk dan aset digital berbasis
+          <strong>AgrilBit</strong> adalah platform katalog produk dan aset digital berbasis
           Single Page Application (SPA) yang dibuat untuk memenuhi Tugas Praktikum 12 mata kuliah
           Teknologi Web.
         </p>
