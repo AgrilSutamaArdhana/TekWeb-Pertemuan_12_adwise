@@ -6,7 +6,7 @@ function NotFound() {
       <h1 className="text-8xl font-extrabold text-zinc-200 mb-2">404</h1>
       <h2 className="text-2xl font-bold text-zinc-900 mb-3">Halaman Tidak Ditemukan</h2>
       <p className="text-zinc-600 mb-8">
-        Alamat URL yang Anda tuju tidak tersedia di KaryaBit.
+        Alamat URL yang Anda tuju tidak tersedia di AgrilBit.
       </p>
       <Link
         to="/"

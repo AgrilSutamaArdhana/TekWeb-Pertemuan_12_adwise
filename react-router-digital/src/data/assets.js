@@ -2,7 +2,7 @@ export const assets = [
   {
     id: 1,
     name: 'Emerald Admin UI Kit',
-    creator: 'KaryaBit Studio',
+    creator: 'AgrilBit Studio',
     category: 'UI Kit',
     format: 'Figma & Tailwind',
     fileSize: '42 MB',

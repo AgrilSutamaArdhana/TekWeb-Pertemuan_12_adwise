@@ -86,7 +86,7 @@ function Home() {
       {/* Data Kreator dari API Publik */}
       <section className="max-w-6xl mx-auto px-4 sm:px-6 pb-8">
         <div className="mb-6">
-          <h2 className="text-2xl font-bold text-zinc-900">Komentar yang Dikumpulkan</h2>
+          <h2 className="text-2xl font-bold text-zinc-900">Daftar Kreator Digital</h2>
           <p className="text-sm text-zinc-500">
             Data diambil secara langsung dari JSONPlaceholder API
           </p>
